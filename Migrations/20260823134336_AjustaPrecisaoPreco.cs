@@ -10,11 +10,6 @@ namespace StockAPI.Migrations
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
         {
-            migrationBuilder.RenameColumn(
-                name: "Quantidade",
-                table: "Produtos",
-                newName: "QuantidadeEstoque");
-
             migrationBuilder.AlterColumn<decimal>(
                 name: "Preco",
                 table: "Produtos",
@@ -27,11 +22,6 @@ namespace StockAPI.Migrations
         /// <inheritdoc />
         protected override void Down(MigrationBuilder migrationBuilder)
         {
-            migrationBuilder.RenameColumn(
-                name: "QuantidadeEstoque",
-                table: "Produtos",
-                newName: "Quantidade");
-
             migrationBuilder.AlterColumn<decimal>(
                 name: "Preco",
                 table: "Produtos",
