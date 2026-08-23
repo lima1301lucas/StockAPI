@@ -37,9 +37,9 @@ namespace StockAPI.Migrations
                         .HasColumnType("longtext");
 
                     b.Property<decimal>("Preco")
-                        .HasColumnType("decimal(65,30)");
+                        .HasColumnType("decimal(10,2)");
 
-                    b.Property<int>("Quantidade")
+                    b.Property<int>("QuantidadeEstoque")
                         .HasColumnType("int");
 
                     b.HasKey("Id");

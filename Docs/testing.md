@@ -20,4 +20,4 @@ Data: 23/08/2026
 
 ## Observações
 
-- O campo `Preco` (decimal) foi persistido no MySQL com precisão excessiva (`decimal(65,30)` por padrão do Pomelo/EF Core), ex: `250.900000000000000000000000000000`. Não afeta o funcionamento nem a serialização JSON (retorna limpo, ex: `250.9`), mas é uma melhoria futura: configurar precisão explícita (`decimal(10,2)`) via Fluent API ou Data Annotation.
+- ~~O campo `Preco` (decimal) foi persistido no MySQL com precisão excessiva (`decimal(65,30)` por padrão do Pomelo/EF Core)~~ — **Resolvido**: precisão ajustada para `decimal(10,2)` via `[Column(TypeName = "decimal(10,2)")]` no model `Produto`, aplicada através de nova migration.
